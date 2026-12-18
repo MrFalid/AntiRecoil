@@ -1,21 +1,59 @@
-MIT License
+ANTIRECOIL BY MRFALID — PROPRIETARY LICENSE
+ALL RIGHTS RESERVED
 
-Copyright (c) 2026 MrFalid
+Copyright (c) 2026 MrFalid. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. ОПРЕДЕЛЕНИЯ
+   "Проект" — исходный код, исполняемые файлы, ресурсы, документация,
+   конфигурационные файлы и любые производные материалы, входящие в
+   состав AntiRecoil by MrFalid.
+   "Автор" — MrFalid.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. ЗАПРЕТ ИСПОЛЬЗОВАНИЯ
+   Любое использование Проекта без явного письменного разрешения Автора
+   запрещено. Это включает, но не ограничивается:
+   - запуском исполняемых файлов;
+   - изучением, анализом, декомпиляцией, дизассемблированием;
+   - изменением, модификацией, адаптацией;
+   - распространением, публикацией, передачей третьим лицам;
+   - продажей, сдачей в аренду, лицензированием;
+   - включением в другие продукты;
+   - созданием производных работ.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. ЗАПРЕТ КОПИРОВАНИЯ
+   Копирование Проекта или любой его части в любой форме и любым
+   способом (электронным, механическим, через сеть, на носители)
+   запрещено без явного письменного разрешения Автора.
+
+4. ЗАПРЕТ РАСПРОСТРАНЕНИЯ
+   Публикация, передача, пересылка, размещение в сети, на хостингах,
+   в репозиториях, мессенджерах, на форумах и в любых иных каналах
+   запрещены без явного письменного разрешения Автора.
+
+5. ЗАПРЕТ МОДИФИКАЦИИ
+   Изменение, декомпиляция, дизассемблирование, обфускация, снятие
+   защит, извлечение ресурсов и любые иные формы обратной разработки
+   запрещены.
+
+6. ОТСУТСТВИЕ ГАРАНТИЙ
+   Проект предоставляется "как есть", без каких-либо гарантий,
+   явных или подразумеваемых. Автор не несёт ответственности за
+   любой прямой, косвенный, случайный или иной ущерб, возникший
+   в результате использования или невозможности использования Проекта.
+
+7. ПРЕКРАЩЕНИЕ
+   Любое нарушение условий данной лицензии автоматически прекращает
+   право использования Проекта. При прекращении пользователь обязан
+   удалить все копии Проекта.
+
+8. ПРИМЕНИМОЕ ПРАВО
+   Данная лицензия регулируется применимым законодательством.
+   Если какое-либо положение признано недействительным, остальные
+   положения остаются в силе.
+
+9. ЕДИНСТВЕННОЕ РАЗРЕШЕНИЕ
+   Единственное разрешённое действие — запуск официальной сборки,
+   полученной напрямую от Автора, в личных некоммерческих целях,
+   если Автор не указал иное.
+
+По любым вопросам разрешения обращаться к Автору.
